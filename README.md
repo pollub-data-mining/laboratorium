@@ -1,6 +1,6 @@
 # Data mining: laboratorium
 
-Politechnika Lubelska, 11 grudnia 2026, sala PE109.
+Politechnika Lubelska, 11 grudnia 2026, sala PE123.
 
 [![Otwórz w Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pollub-data-mining/laboratorium/blob/main/DM_lab_student.ipynb)
 
